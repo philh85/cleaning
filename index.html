@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Cleaning Schedule</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script>
+    const APPS_SCRIPT_URL = "https://script.google.com/a/macros/yoder.tyc.edu.tw/s/AKfycbxE9S94zT744pQaVM5p8mEAjYAaXiWitMIpWFLn_G831SvaJ_GjP_-JVIGSXNUrfb0w/exec";
+
+    const params = new URLSearchParams(window.location.search);
+    const isStudent = params.get("view") === "student";
+
+    const target = isStudent
+      ? APPS_SCRIPT_URL + "?view=student"
+      : APPS_SCRIPT_URL;
+
+    window.location.replace(target);
+  </script>
+</head>
+<body>
+  Redirecting...
+</body>
+</html>
